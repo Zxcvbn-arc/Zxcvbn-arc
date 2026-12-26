@@ -2,9 +2,9 @@
 
 <img src="assets/hero.svg" width="100%" alt="Ari: Statistical Computing Student, Software Engineer, Tech Enthusiast" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zxcvbn-arc)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ari-sadewa-989546137)
+<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://example.com) -->
 
 **[🌳 Skill tree](#-skill-tree)** &nbsp;|&nbsp; **[📜 Quest log](#-quest-log)** &nbsp;|&nbsp; **[⚔️ Fight the boss](#-boss-fight)**
 
@@ -25,10 +25,10 @@ I'm a **Statistical Computing student at Politeknik Statistika STIS** who likes 
 <br/>
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,python,java,html,css" alt="TypeScript, JavaScript, Python, Java, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,c,java,html,css," alt="TypeScript, JavaScript, Python, Java, HTML, CSS" />
 
 **Frameworks and libraries**<br/>
-<img src="https://skillicons.dev/icons?i=nestjs,nextjs,react,vue,nodejs,tailwind,prisma" alt="NestJS, Next.js, React, Vue, Node.js, Tailwind, Prisma" />
+<img src="https://skillicons.dev/icons?i=c,nestjs,nextjs,react,reactnative,vue,nodejs,tailwind,prisma,bootstrap,laravel,flutter," alt="" />
 
 **Database and infrastructure**<br/>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,nginx,linux,git,github,gitlab" alt="MySQL, PostgreSQL, Redis, Docker, Nginx, Linux, Git, GitHub, GitLab" />
