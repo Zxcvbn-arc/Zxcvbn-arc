@@ -118,8 +118,14 @@ def main():
     run("git", "add", "game/state.json", "assets/boss.svg", "README.md")
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode:
         run("git", "commit", "-m", "game: resolve boss attacks")
-        run("git", "pull", "--rebase")
-        run("git", "push")
+        for attempt in range(3):
+            run("git", "pull", "--rebase")
+            push = subprocess.run(["git", "push"], cwd=ROOT, capture_output=True, text=True)
+            if push.returncode == 0:
+                break
+            print(push.stderr)
+        else:
+            sys.exit("git push failed 3 times")
     for number, reply in replies:
         run("gh", "issue", "close", str(number), "--comment", reply)
 
