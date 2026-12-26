@@ -54,7 +54,7 @@ I'm a **Statistical Computing student at Politeknik Statistika STIS** who likes 
 A bug has taken over my profile. Pick a weapon, then press the green button to submit the issue. A bot resolves your attack. One attack per player per day.
 
 <p align="center">
-  <img src="assets/boss.svg" width="100%" alt="Boss arena showing the current boss and its HP" />
+  <img src="assets/boss.svg?v=11" width="100%" alt="Boss arena showing the current boss and its HP" />
 </p>
 
 <p align="center">
