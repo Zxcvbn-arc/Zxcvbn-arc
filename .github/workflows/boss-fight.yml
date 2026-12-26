@@ -1,0 +1,25 @@
+name: Boss fight
+
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: boss-fight
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  attack:
+    if: startsWith(github.event.issue.title, 'boss:attack:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - run: python3 game/boss.py
+        env:
+          GH_TOKEN: ${{ github.token }}
