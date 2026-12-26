@@ -97,8 +97,10 @@ def save(state):
     STATE.write_text(json.dumps(state, indent=2) + "\n")
     render(state)
     block = f"<!-- HOF:START -->\n{hall_of_fame(state)}\n<!-- HOF:END -->"
-    README.write_text(re.sub(r"<!-- HOF:START -->.*?<!-- HOF:END -->", lambda _: block,
-                             README.read_text(encoding="utf-8"), flags=re.S), encoding="utf-8")
+    page = re.sub(r"<!-- HOF:START -->.*?<!-- HOF:END -->", lambda _: block,
+                  README.read_text(encoding="utf-8"), flags=re.S)
+    page = re.sub(r"assets/boss\.svg(\?v=\d+)?", f"assets/boss.svg?v={state['last_issue']}", page)
+    README.write_text(page, encoding="utf-8")
 
 def run(*cmd):
     return subprocess.run(cmd, cwd=ROOT, check=True, capture_output=True, text=True).stdout
