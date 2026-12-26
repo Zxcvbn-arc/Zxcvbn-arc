@@ -66,7 +66,9 @@ A bug has taken over my profile. Pick a weapon, then press the green button to s
 ### 🏆 Hall of fame
 
 <!-- HOF:START -->
-_No heroes yet. Yours could be the first name here._
+| Rank | Player | Damage | Bosses slain |
+|:-:|:--|--:|--:|
+| 🥇 | [@Ari12sadewa](https://github.com/Ari12sadewa) | 5 | 0 |
 <!-- HOF:END -->
 
 ## `$ side-quests`
