@@ -68,7 +68,8 @@ A bug has taken over my profile. Pick a weapon, then press the green button to s
 <!-- HOF:START -->
 | Rank | Player | Damage | Bosses slain |
 |:-:|:--|--:|--:|
-| 🥇 | [@Ari12sadewa](https://github.com/Ari12sadewa) | 5 | 0 |
+| 🥇 | [@arisadewa2223](https://github.com/arisadewa2223) | 16 | 0 |
+| 🥈 | [@Ari12sadewa](https://github.com/Ari12sadewa) | 5 | 0 |
 <!-- HOF:END -->
 
 ## `$ side-quests`

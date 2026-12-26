@@ -1,7 +1,7 @@
 {
   "wave": 1,
-  "hp": 95,
-  "last_issue": 9,
+  "hp": 79,
+  "last_issue": 10,
   "players": {
     "Zxcvbn-arc": {
       "damage": 0,
@@ -12,9 +12,15 @@
       "damage": 5,
       "kills": 0,
       "last": "2026-12-26"
+    },
+    "arisadewa2223": {
+      "damage": 16,
+      "kills": 0,
+      "last": "2026-12-26"
     }
   },
   "log": [
+    "@arisadewa2223 used console.log: -16 HP",
     "@Ari12sadewa used console.log: -5 HP",
     "@Zxcvbn-arc used git revert: missed!"
   ]
