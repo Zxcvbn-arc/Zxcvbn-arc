@@ -54,7 +54,7 @@ I'm a **Statistical Computing student at Politeknik Statistika STIS** who likes 
 A bug has taken over my profile. Pick a weapon, then press the green button to submit the issue. A bot resolves your attack. One attack per player per day.
 
 <p align="center">
-  <img src="assets/boss.svg?v=12" width="100%" alt="Boss arena showing the current boss and its HP" />
+  <img src="assets/boss.svg?v=13" width="100%" alt="Boss arena showing the current boss and its HP" />
 </p>
 
 <p align="center">
@@ -68,8 +68,8 @@ A bug has taken over my profile. Pick a weapon, then press the green button to s
 <!-- HOF:START -->
 | Rank | Player | Damage | Bosses slain |
 |:-:|:--|--:|--:|
-| 🥇 | [@arisadewa2223](https://github.com/arisadewa2223) | 16 | 0 |
-| 🥈 | [@Ari12sadewa](https://github.com/Ari12sadewa) | 5 | 0 |
+| 🥇 | [@Ari12sadewa](https://github.com/Ari12sadewa) | 35 | 0 |
+| 🥈 | [@arisadewa2223](https://github.com/arisadewa2223) | 16 | 0 |
 <!-- HOF:END -->
 
 ## `$ side-quests`
